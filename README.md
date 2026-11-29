@@ -1,4 +1,4 @@
-# StillHere
+# Still Here
 My modpack - A Minecraft 1.21.1 Fabric modpack.
 
 ## Download
@@ -8,4 +8,4 @@ My modpack - A Minecraft 1.21.1 Fabric modpack.
 https://github.com/ascysics/StillHere/issues
 
 ## Wiki
-[WIP]
+See the Wiki tab for guides.
